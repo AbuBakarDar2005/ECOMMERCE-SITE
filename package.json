@@ -1,0 +1,18 @@
+{
+  "name": "lumen-optics-mern",
+  "version": "1.0.0",
+  "description": "Full-stack MERN Optical E-Commerce Platform with Prescription Configurator, Virtual Try-On, Home Try-On, Eye Exam Booking, and Admin Dashboard",
+  "private": true,
+  "scripts": {
+    "install:all": "npm install && npm --prefix server install && npm --prefix client install",
+    "dev": "concurrently -n API,WEB -c cyan,magenta \"npm --prefix server run dev\" \"npm --prefix client run dev\"",
+    "server": "npm --prefix server run dev",
+    "client": "npm --prefix client run dev",
+    "seed": "npm --prefix server run seed",
+    "build": "npm --prefix client run build",
+    "start": "npm --prefix server run start"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.0"
+  }
+}
