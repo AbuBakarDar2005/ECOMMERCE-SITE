@@ -1,6 +1,7 @@
 {
   "name": "lumen-optics-mern",
   "version": "1.0.0",
+  "type": "module",
   "description": "Full-stack MERN Optical E-Commerce Platform with Prescription Configurator, Virtual Try-On, Home Try-On, Eye Exam Booking, and Admin Dashboard",
   "private": true,
   "scripts": {
